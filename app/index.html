@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finds — Black Friday Deal Finder</title>
+<meta name="description" content="21 real Black Friday and Cyber Monday deals, checked 27 Nov 2026, with an honest verdict on each one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Crect%20width='16'%20height='16'%20fill='%23e8a100'/%3E%3Ctext%20x='8'%20y='12'%20font-size='11'%20text-anchor='middle'%20font-family='sans-serif'%20font-weight='bold'%20fill='%23191410'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand"><a href="#/">Friday Finds</a></p>
+    <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on each one.</p>
+  </div>
+</header>
+<div class="wrap">
+  <section id="controls" class="controls" aria-label="Search and filters">
+    <label>Search <input id="search" type="search" placeholder="Search products, stores…" autocomplete="off"></label>
+    <label>Category <select id="category"><option value="All">All categories</option></select></label>
+    <label>Store <select id="store"><option value="All">All stores</option></select></label>
+    <label>Min. discount <select id="min-discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select></label>
+    <label>Sort <select id="sort"></select></label>
+  </section>
+  <main id="app"></main>
+  <footer class="site-footer">
+    <p>21 deals, checked 27 Nov 2026, 09:00 UTC, from deals sources that name the store. Every price shows where it was read; check the price at the store before you buy — Black Friday prices move all day.</p>
+    <p>Friday Finds is an independent deal finder. Store names belong to their owners; links go to the stores themselves.</p>
+  </footer>
+</div>
+</body>
+</html>
